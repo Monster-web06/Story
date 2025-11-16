@@ -1,0 +1,2 @@
+chapter3.txt are the last file inside the story folder. \
+Inside the story folder we learn about version control.. 
